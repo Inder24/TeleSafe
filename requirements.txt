@@ -1,0 +1,6 @@
+telethon==1.42.0
+textual>=0.70.0
+sqlalchemy>=2.0.0
+python-dotenv>=1.0.0
+apscheduler>=3.10.0
+cryptg          # optional but makes Telethon encryption much faster

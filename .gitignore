@@ -1,0 +1,31 @@
+# Credentials — NEVER commit these
+.env
+*.session
+*.session-journal
+
+# Database
+telesafe.db
+telesafe.db-shm
+telesafe.db-wal
+
+# Exports (may contain sensitive report data)
+exports/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
