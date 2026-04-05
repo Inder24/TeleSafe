@@ -26,6 +26,9 @@ dist/
 build/
 .pytest_cache/
 
+# Private application documents (contain personal/org details)
+NCMEC_APPLICATION.md
+
 # OS
 .DS_Store
 Thumbs.db
